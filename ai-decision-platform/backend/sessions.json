@@ -1,0 +1,1230 @@
+{
+  "8fd58470-54ba-4e1e-b908-01d04090ec3f": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T22:16:36.039383",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T22:16:36.151512",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T22:16:35.758812",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T22:16:35.636078",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T22:16:36.151512",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T22:16:36.151512"
+    },
+    "user": "admin"
+  },
+  "c54146b6-f103-4a13-a93d-3e88191212e5": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T22:17:18.236332",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T22:17:18.236332",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T22:17:17.932375",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T22:17:17.835778",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T22:17:18.236332",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T22:17:18.236332"
+    },
+    "user": "admin"
+  },
+  "b8edab8b-e114-4160-a04a-70bf02b2491b": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T22:19:03.913158",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T22:19:03.913158",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T22:19:05.654290",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T22:19:04.227466",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T22:19:03.913158",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T22:19:05.654290"
+    },
+    "user": "admin"
+  },
+  "24417ced-a5df-4949-9ec0-884b012798b8": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T22:44:57.755176",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T22:44:57.755176",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T22:44:57.500097",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T22:44:57.500097",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T22:44:57.755176",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T22:44:57.755176"
+    },
+    "user": "admin"
+  },
+  "b55e9b3b-ada4-42b1-a110-9d4cd4886977": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T22:51:34.780201",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T22:51:34.766641",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T22:51:34.281617",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T22:51:34.281617",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T22:51:34.690370",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T22:51:34.780201"
+    },
+    "user": "admin"
+  },
+  "20eea008-3144-41f2-bc67-aa36fdf29dbc": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T22:55:13.200485",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T22:55:13.223135",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T22:55:13.963771",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T22:55:14.724454",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T22:55:13.186770",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T22:55:14.724454"
+    },
+    "user": "admin"
+  },
+  "e7d9fc72-a87c-48ea-9ea9-4ef3698dd5f4": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T23:10:48.094289",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T23:10:48.236842",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T23:10:47.852522",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T23:10:47.852522",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T23:10:48.081241",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T23:10:48.236842"
+    },
+    "user": "admin"
+  },
+  "7408f296-55f5-4a78-9bcf-255d4560a9e1": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T23:12:23.923082",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T23:12:23.923082",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T23:12:23.661782",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T23:12:23.661782",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T23:12:23.923082",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T23:12:23.923082"
+    },
+    "user": "admin"
+  },
+  "1e3fd768-04be-4400-a0b4-d3984afa0b42": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T23:31:14.218460",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T23:31:14.187562",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T23:31:13.961539",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T23:31:13.961539",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T23:31:14.187562",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T23:31:14.218460"
+    },
+    "user": "admin"
+  },
+  "ed68af86-fbc1-4ba3-8c53-1394000e4f4b": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T23:38:51.970043",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T23:38:51.970043",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T23:38:51.730626",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T23:38:51.730626",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T23:38:51.970043",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T23:38:51.970043"
+    },
+    "user": "admin"
+  },
+  "f2120cc3-0163-4151-8d7e-4b83e4e660a7": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T23:39:34.610266",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T23:39:34.611909",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T23:39:34.363050",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T23:39:34.348096",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T23:39:34.611909",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T23:39:34.613022"
+    },
+    "user": "admin"
+  },
+  "b39490d8-62f8-47d3-b5fb-6e643ca550f7": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-14T23:40:51.749324",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-14T23:40:51.790743",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-14T23:40:51.552227",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-14T23:40:51.542878",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-14T23:40:51.809764",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-14T23:40:51.809764"
+    },
+    "user": "admin"
+  },
+  "79e8f36f-7857-424f-8066-f476f33a6d10": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Competitors are using influencer marketing and seasonal discounts. Market growth 8% YoY.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing budget 30%, introduce referral programs, optimize pricing to $160/order.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k) and uncertain ROI. Market saturation risk. Mitigate: A/B test campaigns.",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing budget 30%, introduce r...' mitigating 'High marketing cost ($20k) and uncertain ROI. Mark...'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-15T09:17:45.143842",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-15T09:17:45.079664",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-15T09:17:44.903430",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-15T09:17:44.899505",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-15T09:17:45.143842",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-15T09:17:45.143842"
+    },
+    "user": "admin"
+  },
+  "1c2671d3-a21b-4773-8456-0dc9c32de104": {
+    "query": "Best marketing strategy for Q4?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Business performance is stable across all metrics.\nMarket Context: AAPL trading at $189.45 (1.15%)",
+      "\ud83d\udcc8 Market Research: Market stable, average competitor growth 7%.\nCrypto Markets: BTC at $45,250 (+2.35% 24h)",
+      "\ud83d\ude80 Strategy Advisor: Balanced growth strategy: 20% marketing + 10% efficiency improvements.\nMarket Adjustment: Reduced 5% due to market 1.15%",
+      "\u26a0\ufe0f Risk Predictor: Moderate execution risks. Monitor KPIs weekly.",
+      "\ud83e\udde0 Final Decision: Execute 'Balanced growth strategy: 20% marketing + 10% effi...' mitigating 'Moderate execution risks. Monitor KPIs weekly....'."
+    ],
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 189.45,
+          "change": 2.15,
+          "change_percent": "1.15%",
+          "timestamp": "2026-04-15T09:19:31.437910",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 142.8,
+          "change": -1.2,
+          "change_percent": "-0.83%",
+          "timestamp": "2026-04-15T09:19:31.479542",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 45250.5,
+          "change_24h": 2.35,
+          "timestamp": "2026-04-15T09:19:31.359632",
+          "source": "Fallback (Demo Data)"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2850.75,
+          "change_24h": -1.2,
+          "timestamp": "2026-04-15T09:19:31.570457",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "indices": [
+        {
+          "symbol": "SPY",
+          "price": 589.2,
+          "change": 1.5,
+          "change_percent": "0.25%",
+          "timestamp": "2026-04-15T09:19:31.467773",
+          "source": "Fallback (Demo Data)"
+        }
+      ],
+      "timestamp": "2026-04-15T09:19:31.570457"
+    },
+    "user": "admin"
+  },
+  "f40ba453-3a36-4196-b885-ecade94d5408": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\n\ud83d\udcca Today's Market Context: Today's AAPL: $230.15 (+0.55%), Vol:45,000,000, O:229.80 H:231.20 L:229.10",
+      "\ud83d\udcc8 Market Research: Competitors using influencer marketing + discounts. Market growth 8% YoY.\n\ud83d\udcb0 Today's BTC: $73,992 (-0.46%) NVDA: +1.58% (AI sector hot)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing 30%, referrals, price to $160/order.\nMarket Adjustment: S&P500 +0.21% today TSLA vol high @ 110,000,000",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k), uncertain ROI, saturation risk. A/B test. \u26a0\ufe0f Partial market data - verify connections",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing 30%, referrals, price t...' mitigating 'High marketing cost ($20k), uncertain ROI, saturat...'."
+    ],
+    "market_data": {
+      "today": "2026-04-15",
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 230.15,
+          "change": 1.25,
+          "change_percent": "+0.55%",
+          "volume": 45000000,
+          "open": 229.8,
+          "high": 231.2,
+          "low": 229.1,
+          "timestamp": "2026-04-15T11:39:47.462687",
+          "today": "2026-04-15",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 183.75,
+          "change": 0.95,
+          "change_percent": "+0.52%",
+          "volume": 22000000,
+          "open": 183.0,
+          "high": 184.5,
+          "low": 182.8,
+          "timestamp": "2026-04-15T11:39:50.125261",
+          "today": "2026-04-15",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "NVDA",
+          "price": 135.2,
+          "change": 2.1,
+          "change_percent": "+1.58%",
+          "volume": 320000000,
+          "open": 133.5,
+          "high": 136.0,
+          "low": 133.2,
+          "timestamp": "2026-04-15T11:39:52.816416",
+          "today": "2026-04-15",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "TSLA",
+          "price": 350.8,
+          "change": -4.2,
+          "change_percent": "-1.18%",
+          "volume": 110000000,
+          "open": 355.0,
+          "high": 356.5,
+          "low": 349.0,
+          "timestamp": "2026-04-15T11:39:55.534277",
+          "today": "2026-04-15",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "SPY",
+          "price": 581.5,
+          "change": 1.2,
+          "change_percent": "+0.21%",
+          "volume": 70000000,
+          "open": 580.8,
+          "high": 582.2,
+          "low": 580.2,
+          "timestamp": "2026-04-15T11:39:58.239993",
+          "today": "2026-04-15",
+          "source": "Current Fallback"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 73992,
+          "change_24h": -0.455173669086635,
+          "market_cap": 1481983277972.015,
+          "volume_24h": 52974442783.28487,
+          "timestamp": "2026-04-15T11:39:58.936321",
+          "today": "2026-04-15",
+          "source": "CoinGecko Live"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 2318.69,
+          "change_24h": -1.8348767289005288,
+          "market_cap": 280033117587.1643,
+          "volume_24h": 22810709007.68569,
+          "timestamp": "2026-04-15T11:39:58.936321",
+          "today": "2026-04-15",
+          "source": "CoinGecko Live"
+        }
+      ],
+      "timestamp": "2026-04-15T11:40:13.731317"
+    },
+    "user": "admin"
+  },
+  "0f520a14-d97e-4825-9c0e-ba6b5b7e5d46": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\n\ud83d\udcca Today's Market Context: Today's AAPL: $230.15 (+0.55%), Vol:45,000,000, O:229.80 H:231.20 L:229.10",
+      "\ud83d\udcc8 Market Research: Competitors using influencer marketing + discounts. Market growth 8% YoY.\n\ud83d\udcb0 Today's BTC: $77,137 (+3.15%) NVDA: +1.58% (AI sector hot)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing 30%, referrals, price to $160/order.\nMarket Adjustment: S&P500 +0.21% today TSLA vol high @ 110,000,000",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k), uncertain ROI, saturation risk. A/B test. \u26a0\ufe0f Partial market data - verify connections",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing 30%, referrals, price t...' mitigating 'High marketing cost ($20k), uncertain ROI, saturat...'."
+    ],
+    "market_data": {
+      "today": "2026-04-18",
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 230.15,
+          "change": 1.25,
+          "change_percent": "+0.55%",
+          "volume": 45000000,
+          "open": 229.8,
+          "high": 231.2,
+          "low": 229.1,
+          "timestamp": "2026-04-18T12:06:58.884409",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 183.75,
+          "change": 0.95,
+          "change_percent": "+0.52%",
+          "volume": 22000000,
+          "open": 183.0,
+          "high": 184.5,
+          "low": 182.8,
+          "timestamp": "2026-04-18T12:07:04.000875",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "NVDA",
+          "price": 135.2,
+          "change": 2.1,
+          "change_percent": "+1.58%",
+          "volume": 320000000,
+          "open": 133.5,
+          "high": 136.0,
+          "low": 133.2,
+          "timestamp": "2026-04-18T12:07:08.816996",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "TSLA",
+          "price": 350.8,
+          "change": -4.2,
+          "change_percent": "-1.18%",
+          "volume": 110000000,
+          "open": 355.0,
+          "high": 356.5,
+          "low": 349.0,
+          "timestamp": "2026-04-18T12:07:13.733071",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "SPY",
+          "price": 581.5,
+          "change": 1.2,
+          "change_percent": "+0.21%",
+          "volume": 70000000,
+          "open": 580.8,
+          "high": 582.2,
+          "low": 580.2,
+          "timestamp": "2026-04-18T12:07:18.239877",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 77137,
+          "change_24h": 3.145676405930617,
+          "market_cap": 1544055610883.4592,
+          "volume_24h": 71662333816.07545,
+          "timestamp": "2026-04-18T12:07:19.351268",
+          "today": "2026-04-18",
+          "source": "CoinGecko Live"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 3850.25,
+          "change_24h": 0.75,
+          "market_cap": 463000000000.0,
+          "volume_24h": 15000000000.0,
+          "timestamp": "2026-04-18T12:07:19.364765",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        }
+      ],
+      "timestamp": "2026-04-18T12:07:19.364765"
+    },
+    "user": "admin"
+  },
+  "dbdbaf79-6883-4a93-bd08-e9550c1ee28a": {
+    "query": "How to increase sales 20%?",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Sales currently growing at 12%, but customer acquisition is low. Average order value $150.\n\ud83d\udcca Today's Market Context: Today's AAPL: $230.15 (+0.55%), Vol:45,000,000, O:229.80 H:231.20 L:229.10",
+      "\ud83d\udcc8 Market Research: Competitors using influencer marketing + discounts. Market growth 8% YoY.\n\ud83d\udcb0 Today's BTC: $100,250 (+1.25%) NVDA: +1.58% (AI sector hot)",
+      "\ud83d\ude80 Strategy Advisor: Increase digital marketing 30%, referrals, price to $160/order.\nMarket Adjustment: S&P500 +0.21% today TSLA vol high @ 110,000,000",
+      "\u26a0\ufe0f Risk Predictor: High marketing cost ($20k), uncertain ROI, saturation risk. A/B test. \u26a0\ufe0f Partial market data - verify connections",
+      "\ud83e\udde0 Final Decision: Execute 'Increase digital marketing 30%, referrals, price t...' mitigating 'High marketing cost ($20k), uncertain ROI, saturat...'."
+    ],
+    "market_data": {
+      "today": "2026-04-18",
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 230.15,
+          "change": 1.25,
+          "change_percent": "+0.55%",
+          "volume": 45000000,
+          "open": 229.8,
+          "high": 231.2,
+          "low": 229.1,
+          "timestamp": "2026-04-18T12:09:44.362736",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 183.75,
+          "change": 0.95,
+          "change_percent": "+0.52%",
+          "volume": 22000000,
+          "open": 183.0,
+          "high": 184.5,
+          "low": 182.8,
+          "timestamp": "2026-04-18T12:09:50.096135",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "NVDA",
+          "price": 135.2,
+          "change": 2.1,
+          "change_percent": "+1.58%",
+          "volume": 320000000,
+          "open": 133.5,
+          "high": 136.0,
+          "low": 133.2,
+          "timestamp": "2026-04-18T12:09:53.833862",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "TSLA",
+          "price": 350.8,
+          "change": -4.2,
+          "change_percent": "-1.18%",
+          "volume": 110000000,
+          "open": 355.0,
+          "high": 356.5,
+          "low": 349.0,
+          "timestamp": "2026-04-18T12:09:59.441510",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "SPY",
+          "price": 581.5,
+          "change": 1.2,
+          "change_percent": "+0.21%",
+          "volume": 70000000,
+          "open": 580.8,
+          "high": 582.2,
+          "low": 580.2,
+          "timestamp": "2026-04-18T12:10:05.164118",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 100250.5,
+          "change_24h": 1.25,
+          "market_cap": 1980000000000.0,
+          "volume_24h": 35000000000.0,
+          "timestamp": "2026-04-18T12:10:07.132159",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 3850.25,
+          "change_24h": 0.75,
+          "market_cap": 463000000000.0,
+          "volume_24h": 15000000000.0,
+          "timestamp": "2026-04-18T12:10:11.211796",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        }
+      ],
+      "timestamp": "2026-04-18T12:10:13.891217"
+    },
+    "user": "admin"
+  },
+  "7012ed9a-5fa9-4924-9b1d-25cfd52135b1": {
+    "query": "ESG optimize Tesla portfolio",
+    "messages": [
+      "\ud83d\udcca Data Analyst: Business performance is stable across all metrics.\n\ud83d\udcca Today's Market Context: Today's AAPL: $230.15 (+0.55%), Vol:45,000,000, O:229.80 H:231.20 L:229.10",
+      "\ud83d\udcc8 Market Research: Market stable, competitor growth 7%.\n\ud83d\udcb0 Today's BTC: $100,250 (+1.25%) NVDA: +1.58% (AI sector hot)",
+      "\ud83d\ude80 Strategy Advisor: Balanced growth: 20% marketing + 10% efficiency.\nMarket Adjustment: S&P500 +0.21% today TSLA vol high @ 110,000,000",
+      "\u26a0\ufe0f Risk Predictor: Moderate risks. Weekly KPI monitor. \u26a0\ufe0f Partial market data - verify connections",
+      "\ud83e\udde0 Final Decision: Execute 'Balanced growth: 20% marketing + 10% efficiency.\nM...' mitigating 'Moderate risks. Weekly KPI monitor. \u26a0\ufe0f Partial mar...'."
+    ],
+    "market_data": {
+      "today": "2026-04-18",
+      "stocks": [
+        {
+          "symbol": "AAPL",
+          "price": 230.15,
+          "change": 1.25,
+          "change_percent": "+0.55%",
+          "volume": 45000000,
+          "open": 229.8,
+          "high": 231.2,
+          "low": 229.1,
+          "timestamp": "2026-04-18T12:12:30.883857",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "GOOGL",
+          "price": 183.75,
+          "change": 0.95,
+          "change_percent": "+0.52%",
+          "volume": 22000000,
+          "open": 183.0,
+          "high": 184.5,
+          "low": 182.8,
+          "timestamp": "2026-04-18T12:12:37.835911",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "NVDA",
+          "price": 135.2,
+          "change": 2.1,
+          "change_percent": "+1.58%",
+          "volume": 320000000,
+          "open": 133.5,
+          "high": 136.0,
+          "low": 133.2,
+          "timestamp": "2026-04-18T12:12:42.804027",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "TSLA",
+          "price": 350.8,
+          "change": -4.2,
+          "change_percent": "-1.18%",
+          "volume": 110000000,
+          "open": 355.0,
+          "high": 356.5,
+          "low": 349.0,
+          "timestamp": "2026-04-18T12:12:48.377814",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "SPY",
+          "price": 581.5,
+          "change": 1.2,
+          "change_percent": "+0.21%",
+          "volume": 70000000,
+          "open": 580.8,
+          "high": 582.2,
+          "low": 580.2,
+          "timestamp": "2026-04-18T12:12:51.455711",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        }
+      ],
+      "crypto": [
+        {
+          "symbol": "BITCOIN",
+          "price": 100250.5,
+          "change_24h": 1.25,
+          "market_cap": 1980000000000.0,
+          "volume_24h": 35000000000.0,
+          "timestamp": "2026-04-18T12:12:55.135745",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        },
+        {
+          "symbol": "ETHEREUM",
+          "price": 3850.25,
+          "change_24h": 0.75,
+          "market_cap": 463000000000.0,
+          "volume_24h": 15000000000.0,
+          "timestamp": "2026-04-18T12:12:56.503430",
+          "today": "2026-04-18",
+          "source": "Current Fallback"
+        }
+      ],
+      "timestamp": "2026-04-18T12:12:56.561127"
+    },
+    "user": "admin"
+  }
+}
