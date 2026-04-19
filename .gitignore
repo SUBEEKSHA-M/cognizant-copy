@@ -1,1 +1,53 @@
-/venv
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Backend
+ai-decision-platform/backend/sessions.*
+ai-decision-platform/backend/logs/
+ai-decision-platform/logs/
+.env
+.env.local
+.env.*.local
+
+# Frontend
+ai-decision-platform/frontend/node_modules/
+ai-decision-platform/frontend/dist/
+ai-decision-platform/frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
