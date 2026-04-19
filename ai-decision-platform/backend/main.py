@@ -252,37 +252,55 @@ async def websocket_endpoint(websocket: WebSocket):
                 "session_id": session_id
             })
             
-            # Stream agent responses one by one
-            messages, market_data = await run_agents(query)
-            
-            for msg in messages:
+            try:
+                # Stream results from agents in real-time
+                accumulated_messages = []
+                last_market_data = {}
+                
+                async for message in run_agents(query):
+                    try:
+                        if message["type"] == "message":
+                            accumulated_messages.append(message["content"])
+                        elif message["type"] == "market_data":
+                            last_market_data = message["data"]
+                            
+                        await websocket.send_json(message)
+                        # Small delay for visual streaming effect
+                        await asyncio.sleep(0.1)
+                    except:
+                        break # Connection closed
+                
+                # Save session with captured data
+                save_session(session_id, {
+                    "query": query,
+                    "messages": accumulated_messages,
+                    "market_data": last_market_data,
+                    "user": username
+                })
+                logger.info(f"WebSocket query processed for user {username}: {query[:50]}")
+                
+            except Exception as inner_e:
+                error_msg = str(inner_e)
+                if "getaddrinfo" in error_msg or "Connection error" in error_msg or "11001" in error_msg:
+                    friendly_msg = "Network Error: Unable to reach AI services. Please check your internet connection."
+                elif "429" in error_msg or "quota" in error_msg.lower():
+                    friendly_msg = "API Quota Exceeded: Your OpenAI API key has run out of credits."
+                else:
+                    friendly_msg = f"An error occurred while analyzing: {error_msg[:100]}"
+                
                 await websocket.send_json({
                     "type": "message",
-                    "content": msg
+                    "content": f"### ❌ Error\n\n{friendly_msg}"
                 })
-                # Small delay for streaming effect
-                await asyncio.sleep(0.3)
-            
-            # Send market data
-            await websocket.send_json({
-                "type": "market_data",
-                "data": market_data
-            })
-            
-            #Save session
-            save_session(session_id, {
-                "query": query,
-                "messages": messages,
-                "market_data": market_data,
-                "user": username
-            })
-            
-            logger.info(f"WebSocket query processed for user {username}: {query[:50]}")
+                logger.error(f"Agent execution failed: {inner_e}")
             
     except Exception as e:
         log_error(e, "websocket_endpoint")
     finally:
-        await websocket.close()
+        try:
+            await websocket.close()
+        except:
+            pass
         logger.info(f"WebSocket connection closed")
 
 @app.get("/api/market-data", tags=["market"])

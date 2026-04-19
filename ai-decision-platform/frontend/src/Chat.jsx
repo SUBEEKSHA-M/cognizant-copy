@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import axios from 'axios'
 
-function Chat({ setSessionId, setMessages, token, messages: parentMessages }) {
+function Chat({ setSessionId, setMessages, token, messages: parentMessages, setActiveTab }) {
   const [query, setQuery] = useState('')
   const [loading, setLoading] = useState(false)
   const [status, setStatus] = useState('idle')
@@ -61,7 +61,13 @@ function Chat({ setSessionId, setMessages, token, messages: parentMessages }) {
     if (!query.trim()) return
 
     setLoading(true)
-  setStatus('loading')
+    setStatus('loading')
+    setActiveTab('dashboard') // Automatically switch to dashboard to see results!
+    setMessages([{ 
+      role: 'system', 
+      content: `### 🤖 AI Analysis Started\nAnalyzing: "${query}"... Please wait while our agents gather insights.`,
+      timestamp: new Date().toLocaleTimeString()
+    }])
 
     const timeoutId = setTimeout(() => {
       setLoading(false)

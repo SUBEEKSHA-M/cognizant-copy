@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, Legend, PieChart, Pie, Cell, LineChart, Line } from 'recharts'
 import './Dashboard.css'
 
-const COLORS = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042']
+const COLORS = ['#60a5fa', '#34d399', '#fbbf24', '#f87171']
 
 function Dashboard({ messages, sessionId, token }) {
   const messagesEndRef = useRef(null)
@@ -13,7 +13,7 @@ function Dashboard({ messages, sessionId, token }) {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' })
   }, [messages])
 
-  if (!messages.length) return <div className="dashboard"><h2>📊 Insights will appear here</h2></div>
+  if (!messages.length) return <div className="dashboard empty-state"><h2>Insights will appear here once you start chatting...</h2></div>
 
   // Enhanced parsing from AI agent messages
   let growthBoost = 1
@@ -21,11 +21,11 @@ function Dashboard({ messages, sessionId, token }) {
   let agentCount = { analyst: 0, strategy: 0, risk: 0 }
   
   messages.forEach(msg => {
-const text = (typeof msg === 'string' ? msg : (msg.content || '')).toLowerCase()
+    const text = (typeof msg === 'string' ? msg : (msg.content || '')).toLowerCase()
 
-    if (text.includes('marketing') || text.includes('growth') || text.includes('increase')) growthBoost = 1.5
-    if (text.includes('high cost') || text.includes('uncertain') || text.includes('high')) riskLevel = 0.6
-    if (text.includes('low') || text.includes('stable')) riskLevel = 0.2
+    if (text.includes('marketing') || text.includes('growth') || text.includes('increase') || text.includes('buy')) growthBoost = 1.5
+    if (text.includes('high cost') || text.includes('uncertain') || text.includes('high') || text.includes('risk-off')) riskLevel = 0.6
+    if (text.includes('low') || text.includes('stable') || text.includes('risk-on')) riskLevel = 0.2
     if (text.includes('analyst') || text.includes('data')) agentCount.analyst++
     if (text.includes('strategy') || text.includes('growth')) agentCount.strategy++
     if (text.includes('risk') || text.includes('cost')) agentCount.risk++
@@ -74,44 +74,55 @@ const text = (typeof msg === 'string' ? msg : (msg.content || '')).toLowerCase()
     URL.revokeObjectURL(url)
   }
 
+  const formatMessage = (msg) => {
+    let text = typeof msg === 'string' ? msg : msg.content || msg;
+    // Replace Markdown headers and bolding with basic HTML
+    let formatted = text.replace(/###\s(.*?)\n/g, '<strong style="color: #f472b6; font-size: 1.1em;">$1</strong><br/>');
+    formatted = formatted.replace(/###\s(.*)/g, '<strong style="color: #f472b6; font-size: 1.1em;">$1</strong>');
+    formatted = formatted.replace(/\*\*(.*?)\*\*/g, '<strong style="color: #a78bfa;">$1</strong>');
+    formatted = formatted.replace(/\n/g, '<br/>');
+    return { __html: formatted };
+  }
+
   return (
     <div className="dashboard">
-      <h2>📈 Decision Insights & Predictions</h2>
-      
-      <button className="export-btn" onClick={handleExport}>
-        💾 Export Insights JSON
-      </button>
+      <div className="dashboard-header">
+        <h2>Decision Insights & Predictions</h2>
+        <button className="export-btn" onClick={handleExport}>
+          Export Insights JSON
+        </button>
+      </div>
 
       <div className="confidence">
-        <div>🧠 Confidence Score: {confidence}%</div>
+        Confidence Score: {confidence}%
       </div>
 
       {showStats && (
         <div className="stats">
           <div className="stat">
-            <div style={{fontSize: '2rem'}}>📊 {messages.length}</div>
-            <div>Total Insights</div>
+            <div className="stat-value">{messages.length}</div>
+            <div className="stat-label">Total Insights</div>
           </div>
           <div className="stat">
-            <div style={{fontSize: '2rem'}}>📈 {Math.round(growthBoost * 100)}%</div>
-            <div>Growth Boost</div>
+            <div className="stat-value">{Math.round(growthBoost * 100)}%</div>
+            <div className="stat-label">Growth Boost</div>
           </div>
           <div className="stat">
-            <div style={{fontSize: '2rem'}}>⚠️ {(riskLevel * 100).toFixed(0)}%</div>
-            <div>Risk Level</div>
+            <div className="stat-value">{(riskLevel * 100).toFixed(0)}%</div>
+            <div className="stat-label">Risk Level</div>
           </div>
         </div>
       )}
 
       <div className="live-messages">
-        <h4>💭 Live Agent Responses</h4>
+        <h4>Live Agent Feed</h4>
         <div className="messages-scroll">
           {messages.slice(-10).map((msg, index) => (
-            <div key={index} className={`message ${typeof msg === 'string' ? 'assistant' : msg.role || 'assistant'}`}>
-              <span className="timestamp">
-                {typeof msg === 'string' ? '' : (msg.timestamp || new Date().toLocaleTimeString())}
+            <div key={index} className="message">
+              <span className="timestamp" style={{fontSize: '0.8rem', color: '#9ca3af', display: 'block', marginBottom: '4px'}}>
+                {typeof msg === 'string' ? new Date().toLocaleTimeString() : (msg.timestamp || new Date().toLocaleTimeString())}
               </span>
-              <p>{typeof msg === 'string' ? msg : msg.content || msg}</p>
+              <div dangerouslySetInnerHTML={formatMessage(msg)} />
             </div>
           ))}
           <div ref={messagesEndRef} />
@@ -120,39 +131,38 @@ const text = (typeof msg === 'string' ? msg : (msg.content || '')).toLowerCase()
 
       <div className="charts">
         <div className="chart">
-          <h3>💰 Sales Forecast (AI Predicted)</h3>
-          <ResponsiveContainer width="100%" height={300}>
+          <h3>Sales Forecast (AI Predicted)</h3>
+          <ResponsiveContainer width="100%" height={250}>
             <BarChart data={salesData}>
-              <XAxis dataKey="name" />
-              <YAxis />
-              <Tooltip />
-              <Legend />
-              <Bar dataKey="sales" fill="#8884d8" />
+              <XAxis dataKey="name" stroke="#9ca3af" />
+              <YAxis stroke="#9ca3af" />
+              <Tooltip cursor={{fill: 'rgba(255,255,255,0.1)'}} contentStyle={{backgroundColor: '#1f2937', border: 'none', borderRadius: '8px'}} />
+              <Bar dataKey="sales" fill="#60a5fa" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
         <div className="chart">
-          <h3>📉 Trend Prediction</h3>
-          <ResponsiveContainer width="100%" height={300}>
+          <h3>Trend Prediction</h3>
+          <ResponsiveContainer width="100%" height={250}>
             <LineChart data={trendData}>
-              <XAxis dataKey="month" />
-              <YAxis />
-              <Tooltip />
-              <Legend />
-              <Line type="monotone" dataKey="value" stroke="#00C49F" strokeWidth={3} />
+              <XAxis dataKey="month" stroke="#9ca3af" />
+              <YAxis stroke="#9ca3af" />
+              <Tooltip contentStyle={{backgroundColor: '#1f2937', border: 'none', borderRadius: '8px'}} />
+              <Line type="monotone" dataKey="value" stroke="#34d399" strokeWidth={3} dot={{r: 4, fill: '#34d399'}} activeDot={{r: 6}} />
             </LineChart>
           </ResponsiveContainer>
         </div>
-        <div className="chart">
-          <h3>⚠️ Risk Distribution</h3>
-          <ResponsiveContainer width="100%" height={300}>
+        <div className="chart full-width" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+          <h3 style={{ alignSelf: 'flex-start' }}>Risk Distribution</h3>
+          <ResponsiveContainer width="100%" height={250}>
             <PieChart>
-              <Pie data={riskData} dataKey="value" nameKey="name" cx="50%" cy="50%" outerRadius={80} fill="#8884d8">
+              <Pie data={riskData} dataKey="value" nameKey="name" cx="50%" cy="50%" innerRadius={60} outerRadius={80} paddingAngle={5}>
                 {riskData.map((entry, index) => (
-                  <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
+                  <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} stroke="rgba(255,255,255,0.1)" />
                 ))}
               </Pie>
-              <Tooltip />
+              <Tooltip contentStyle={{backgroundColor: '#1f2937', border: 'none', borderRadius: '8px'}} />
+              <Legend verticalAlign="bottom" height={36} />
             </PieChart>
           </ResponsiveContainer>
         </div>

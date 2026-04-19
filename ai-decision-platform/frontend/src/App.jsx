@@ -42,9 +42,9 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>🤖 AI Multi-Agent Decision Intelligence Platform</h1>
+        <h1>AI Decision Intelligence Platform</h1>
         <button onClick={handleLogout} className="logout-btn">
-          🚪 Logout
+          Logout
         </button>
       </header>
 
@@ -53,18 +53,18 @@ function App() {
           className={activeTab === 'chat' ? 'tab active' : 'tab'}
           onClick={() => setActiveTab('chat')}
         >
-          💬 Chat
+          Chat
         </button>
         <button
           className={activeTab === 'dashboard' ? 'tab active' : 'tab'}
           onClick={() => setActiveTab('dashboard')}
         >
-          📊 Dashboard
+          Dashboard
         </button>
       </div>
 
       {activeTab === 'chat' && (
-        <Chat setSessionId={setSessionId} setMessages={setMessages} token={token} />
+        <Chat setSessionId={setSessionId} setMessages={setMessages} token={token} setActiveTab={setActiveTab} />
       )}
       {activeTab === 'dashboard' && (
         <Dashboard sessionId={sessionId} messages={messages} token={token} />

@@ -29,37 +29,39 @@ class MarketDataProvider:
         if self._is_cached(cache_key):
             return self.cache[cache_key]
         
-        # Try live yfinance
         try:
-            import yfinance as yf
-            ticker = yf.Ticker(symbol)
-            info = ticker.info
-            hist = ticker.history(period="2d")
-            if not hist.empty:
-                current = info.get('currentPrice', hist['Close'].iloc[-1])
-                prev_close = info.get('previousClose', hist['Close'].iloc[-2] if len(hist) > 1 else current)
-                change = current - prev_close
-                change_pct = (change / prev_close * 100) if prev_close else 0
-                today_data = hist.iloc[-1]
-                result = {
-                    "symbol": symbol,
-                    "price": float(current),
-                    "change": float(change),
-                    "change_percent": f"{change_pct:.2f}%",
-                    "volume": int(today_data.get('Volume', 0)),
-                    "open": float(today_data.get('Open', 0)),
-                    "high": float(today_data.get('High', 0)),
-                    "low": float(today_data.get('Low', 0)),
-                    "timestamp": datetime.now().isoformat(),
-                    "today": self.today,
-                    "source": "Yahoo Finance Live"
-                }
-                self.cache[cache_key] = result
-                self.last_update[cache_key] = datetime.now()
-                return result
-        except Exception as e:
-            print(f"Live stock {symbol} failed: {e} - using fallback")
-        
+            async with aiohttp.ClientSession(headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}) as session:
+                url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d"
+                async with session.get(url) as resp:
+                    if resp.status == 200:
+                        data = await resp.json()
+                        meta = data['chart']['result'][0]['meta']
+                        prev_close = meta.get('chartPreviousClose', 1)
+                        price = meta.get('regularMarketPrice', 0)
+                        volume = meta.get('regularMarketVolume', 0)
+                        
+                        change = price - prev_close
+                        change_pct = (change / prev_close) * 100
+                        
+                        result = {
+                            "symbol": symbol,
+                            "price": round(price, 2),
+                            "change": round(change, 2),
+                            "change_percent": f"{change_pct:+.2f}%",
+                            "volume": volume,
+                            "open": meta.get('regularMarketOpen', 0),
+                            "high": meta.get('regularMarketDayHigh', 0),
+                            "low": meta.get('regularMarketDayLow', 0),
+                            "timestamp": datetime.now().isoformat(),
+                            "today": self.today,
+                            "source": "Yahoo Finance Live"
+                        }
+                        self.cache[cache_key] = result
+                        self.last_update[cache_key] = datetime.now()
+                        return result
+        except Exception:
+            pass # Fallback if live fetching fails
+            
         # Fallback current data
         fallback = {
             "AAPL": {"price": 230.15, "change": 1.25, "change_percent": "+0.55%", "volume": 45000000, "open": 229.80, "high": 231.20, "low": 229.10},
@@ -119,7 +121,7 @@ class MarketDataProvider:
                         self.last_update[cache_key] = datetime.now()
                         return result
         except Exception as e:
-            print(f"Crypto {crypto_id} failed: {e} - fallback")
+            pass # Silently fallback to keep terminal clean
         
         fallback = {
             "bitcoin": {"price": 100250.50, "change_24h": 1.25, "market_cap": 1.98e12, "volume_24h": 3.5e10},

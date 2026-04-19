@@ -32,7 +32,7 @@ function Login({ onLogin }) {
   return (
     <div className="login-container">
       <div className="login-form">
-        <h2>🔐 Login to AI Decision Platform</h2>
+        <h2>Login to AI Decision Platform</h2>
         <form onSubmit={handleSubmit}>
           <div className="form-group">
             <label>Username:</label>
@@ -56,7 +56,7 @@ function Login({ onLogin }) {
           </div>
           {error && <div className="error-message">{error}</div>}
           <button type="submit" disabled={loading}>
-            {loading ? '🔄 Logging in...' : '🚀 Login'}
+            {loading ? 'Logging in...' : 'Login'}
           </button>
         </form>
         <div className="login-info">
