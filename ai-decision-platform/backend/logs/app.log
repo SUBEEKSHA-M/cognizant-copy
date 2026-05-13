@@ -31627,3 +31627,129 @@ Traceback (most recent call last):
   File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 88, in send
     raise WebSocketDisconnect(code=1006)
 starlette.websockets.WebSocketDisconnect
+2026-05-13 14:50:04,497 - ai-decision-platform - INFO - Starting AI Decision Platform v2.0 in development mode
+2026-05-13 15:39:28,912 - ai-decision-platform - INFO - HTTP GET / - 200 - 136.26ms
+2026-05-13 15:39:30,021 - ai-decision-platform - INFO - HTTP GET /favicon.ico - 404 - 61.81ms
+2026-05-13 15:39:51,412 - ai-decision-platform - INFO - HTTP OPTIONS /api/market-history/NVDA - 200 - 12.08ms
+2026-05-13 15:39:51,415 - ai-decision-platform - INFO - HTTP OPTIONS /api/market-history/NVDA - 200 - 13.65ms
+2026-05-13 15:39:51,454 - ai-decision-platform - INFO - HTTP GET /api/market-history/NVDA - 401 - 34.69ms
+2026-05-13 15:39:51,457 - ai-decision-platform - INFO - HTTP GET /api/market-history/NVDA - 401 - 1.73ms
+2026-05-13 15:42:13,532 - ai-decision-platform - INFO - HTTP OPTIONS /api/auth/login - 200 - 1.62ms
+2026-05-13 15:42:13,792 - ai-decision-platform - INFO - User logged in: admin
+2026-05-13 15:42:13,818 - ai-decision-platform - INFO - HTTP POST /api/auth/login - 200 - 281.06ms
+2026-05-13 15:42:13,876 - ai-decision-platform - INFO - HTTP OPTIONS /api/market-history/NVDA - 200 - 1.53ms
+2026-05-13 15:42:13,882 - ai-decision-platform - INFO - HTTP OPTIONS /api/market-history/NVDA - 200 - 0.52ms
+2026-05-13 15:42:15,506 - ai-decision-platform - INFO - HTTP GET /api/market-history/NVDA - 200 - 777.12ms
+2026-05-13 15:42:15,507 - ai-decision-platform - INFO - HTTP GET /api/market-history/NVDA - 200 - 1620.37ms
+2026-05-13 15:42:17,728 - ai-decision-platform - INFO - Market updates WebSocket connected for user: admin
+2026-05-13 15:42:27,399 - ai-decision-platform - INFO - HTTP OPTIONS /api/battle - 200 - 1.04ms
+2026-05-13 15:43:01,367 - ai-decision-platform - INFO - HTTP POST /api/battle - 200 - 33962.56ms
+2026-05-13 15:43:01,380 - ai-decision-platform - INFO - HTTP OPTIONS /api/market-history/AAPL - 200 - 2.18ms
+2026-05-13 15:43:01,383 - ai-decision-platform - INFO - HTTP OPTIONS /api/market-history/TSLA - 200 - 2.63ms
+2026-05-13 15:43:01,834 - ai-decision-platform - INFO - HTTP GET /api/market-history/TSLA - 200 - 433.44ms
+2026-05-13 15:43:01,848 - ai-decision-platform - INFO - HTTP GET /api/market-history/AAPL - 200 - 451.27ms
+2026-05-13 15:43:14,920 - ai-decision-platform - INFO - War Room WebSocket connected for user: admin
+2026-05-13 15:44:27,975 - ai-decision-platform - INFO - WebSocket connection established for user: admin
+2026-05-13 15:48:28,291 - ai-decision-platform - INFO - WebSocket query processed for user admin: How to increase sales 20%?
+2026-05-13 15:55:03,270 - ai-decision-platform - ERROR - Error in websocket_endpoint: (<CloseCode.ABNORMAL_CLOSURE: 1006>, '')
+Traceback (most recent call last):
+  File "D:\AI_Multiagent cpy2\ai-decision-platform\backend\main.py", line 262, in websocket_endpoint
+    data = await websocket.receive_text()
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 119, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 113, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (<CloseCode.ABNORMAL_CLOSURE: 1006>, '')
+2026-05-13 16:03:43,562 - ai-decision-platform - INFO - WebSocket connection closed
+2026-05-13 16:03:44,802 - ai-decision-platform - ERROR - Error in websocket_war_room: (<CloseCode.ABNORMAL_CLOSURE: 1006>, '')
+Traceback (most recent call last):
+  File "D:\AI_Multiagent cpy2\ai-decision-platform\backend\main.py", line 465, in websocket_war_room
+    data = await websocket.receive_text()
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 119, in receive_text
+    self._raise_on_disconnect(message)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 113, in _raise_on_disconnect
+    raise WebSocketDisconnect(message["code"], message.get("reason"))
+starlette.websockets.WebSocketDisconnect: (<CloseCode.ABNORMAL_CLOSURE: 1006>, '')
+2026-05-13 16:03:44,803 - ai-decision-platform - INFO - War Room WebSocket closed
+2026-05-13 16:03:46,128 - ai-decision-platform - INFO - Market updates WebSocket connected for user: admin
+2026-05-13 16:03:49,269 - ai-decision-platform - ERROR - Error in market_updates_websocket: 
+Traceback (most recent call last):
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 330, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 620, in send
+    await self.ensure_open()
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 921, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedOK: received 1001 (going away); then sent 1001 (going away)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 85, in send
+    await self._send(message)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\_exception_handler.py", line 48, in sender
+    await send(message)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 343, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI_Multiagent cpy2\ai-decision-platform\backend\main.py", line 359, in market_updates_websocket
+    await websocket.send_json(market_data)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 175, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 88, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+2026-05-13 16:03:52,095 - ai-decision-platform - INFO - Market updates WebSocket connected for user: admin
+2026-05-13 16:03:55,209 - ai-decision-platform - INFO - Market updates WebSocket connected for user: admin
+2026-05-13 16:03:57,936 - ai-decision-platform - ERROR - Error in market_updates_websocket: 
+Traceback (most recent call last):
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 945, in transfer_data
+    message = await self.read_message()
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 1015, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 1090, in read_data_frame
+    frame = await self.read_frame(max_size)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 1147, in read_frame
+    frame = await Frame.read(
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\framing.py", line 71, in read
+    data = await reader(2)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\asyncio\streams.py", line 706, in readexactly
+    raise exceptions.IncompleteReadError(incomplete, n)
+asyncio.exceptions.IncompleteReadError: 0 bytes read on a total of 2 expected bytes
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 330, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 620, in send
+    await self.ensure_open()
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\websockets\legacy\protocol.py", line 921, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: no close frame received or sent
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 85, in send
+    await self._send(message)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\_exception_handler.py", line 48, in sender
+    await send(message)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 343, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI_Multiagent cpy2\ai-decision-platform\backend\main.py", line 359, in market_updates_websocket
+    await websocket.send_json(market_data)
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 175, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "C:\Users\subee\AppData\Local\Programs\Python\Python310\lib\site-packages\starlette\websockets.py", line 88, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
