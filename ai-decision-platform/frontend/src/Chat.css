@@ -28,9 +28,25 @@
 
 .ticker-items {
   display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 5px;
   font-size: 0.85em;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ticker-items::-webkit-scrollbar {
+  height: 4px;
+}
+
+.ticker-items::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.ticker-items::-webkit-scrollbar-thumb {
+  background: rgba(102, 126, 234, 0.4);
+  border-radius: 2px;
 }
 
 .ticker-item {

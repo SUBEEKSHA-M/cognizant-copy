@@ -85,9 +85,24 @@ async def api_error_handler(request, exc):
         }
     )
 
+from fastapi.exceptions import RequestValidationError
+
+@app.exception_handler(RequestValidationError)
+async def validation_exception_handler(request, exc):
+    log_error(exc, f"Validation error for {request.method} {request.url.path}")
+    return JSONResponse(
+        status_code=422,
+        content={"detail": exc.errors(), "error_code": "VALIDATION_ERROR"}
+    )
+
 # Global exception handler
 @app.exception_handler(Exception)
 async def general_exception_handler(request, exc):
+    if isinstance(exc, HTTPException):
+        return JSONResponse(
+            status_code=exc.status_code,
+            content={"detail": exc.detail, "error_code": "HTTP_ERROR"}
+        )
     log_error(exc, "General exception")
     return JSONResponse(
         status_code=500,
@@ -107,6 +122,13 @@ class Query(BaseModel):
 class LoginRequest(BaseModel):
     username: str
     password: str
+
+class BattleRequest(BaseModel):
+    symbol1: str
+    symbol2: str
+    
+    class Config:
+        str_strip_whitespace = True
 
 # Dependency for authentication
 async def get_current_user(authorization: str = None):
@@ -363,13 +385,140 @@ async def get_session_data(
         log_error(e, "get_session_data")
         raise APIError("Failed to retrieve session", 500, "SESSION_ERROR")
 
+@app.get("/api/sessions", tags=["sessions"])
+async def get_all_sessions(authorization: str = Header(None)):
+    """Get all collaborative team sessions (requires authentication)"""
+    try:
+        await get_current_user(authorization)
+        from db import list_sessions
+        return list_sessions()
+    except Exception as e:
+        log_error(e, "get_all_sessions")
+        raise APIError("Failed to list sessions", 500, "LIST_ERROR")
+
+@app.get("/api/market-history/{symbol}", tags=["market"])
+async def get_market_history(symbol: str, authorization: str = Header(None)):
+    """Get 30-day historical data for a symbol (requires authentication)"""
+    try:
+        await get_current_user(authorization)
+        history = await market_provider.get_historical_data(symbol)
+        return history
+    except HTTPException:
+        raise
+    except Exception as e:
+        log_error(e, f"get_market_history for {symbol}")
+        raise APIError(f"Failed to fetch history for {symbol}", 500, "HISTORY_ERROR")
+
+@app.post("/api/battle", tags=["chat"])
+async def stock_battle(battle_data: BattleRequest, authorization: str = Header(None)):
+    """Analyze two stocks side-by-side (requires authentication)"""
+    try:
+        current_user = await get_current_user(authorization)
+        
+        # Fetch current data for both
+        data1 = await market_provider.get_stock_price(battle_data.symbol1)
+        data2 = await market_provider.get_stock_price(battle_data.symbol2)
+        
+        # Create a concise comparison query for faster response
+        comparison_query = f"Quick Compare: {battle_data.symbol1} vs {battle_data.symbol2}. Focus on which is the better buy right now based on RSI/SMA gaps and recent trend. Keep it concise."
+        
+        # Run the specialized Battle Agent flow
+        from graph import run_battle_agents
+        analysis_messages = []
+        async for message in run_battle_agents(battle_data.symbol1, battle_data.symbol2):
+            if message["type"] == "message":
+                analysis_messages.append(message)
+        
+        return {
+            "symbol1": data1,
+            "symbol2": data2,
+            "analysis": analysis_messages,
+            "user": current_user,
+            "timestamp": datetime.utcnow().isoformat()
+        }
+    except HTTPException:
+        raise
+    except Exception as e:
+        log_error(e, "stock_battle")
+        raise APIError("Battle analysis failed", 500, "BATTLE_ERROR")
+
+
+
+@app.websocket("/ws/war-room")
+async def websocket_war_room(websocket: WebSocket):
+    """WebSocket endpoint for predictive simulation (War Room)"""
+    token = websocket.query_params.get("token")
+    if not token:
+        await websocket.close(code=status.WS_1008_POLICY_VIOLATION)
+        return
+    
+    username = verify_token(token)
+    if not username:
+        await websocket.close(code=status.WS_1008_POLICY_VIOLATION)
+        return
+    
+    await websocket.accept()
+    logger.info(f"War Room WebSocket connected for user: {username}")
+    
+    try:
+        while True:
+            data = await websocket.receive_text()
+            sim_data = json.loads(data)
+            scenario = sim_data.get("scenario", "")
+            
+            if not scenario or not scenario.strip():
+                await websocket.send_json({"type": "error", "content": "Scenario cannot be empty"})
+                continue
+            
+            try:
+                from graph import run_war_room_agents
+                async for message in run_war_room_agents(scenario):
+                    await websocket.send_json(message)
+                    await asyncio.sleep(0.1)
+            except Exception as inner_e:
+                await websocket.send_json({
+                    "type": "message",
+                    "content": f"### ❌ Simulation Failed\n{str(inner_e)}"
+                })
+            
+    except Exception as e:
+        log_error(e, "websocket_war_room")
+    finally:
+        try:
+            await websocket.close()
+        except:
+            pass
+        logger.info(f"War Room WebSocket closed")
+
+
+@app.get("/api/forecast/{symbol}", tags=["forecast"])
+async def get_forecast(
+    symbol: str, 
+    target_year: int = 2030,
+    stress_test: bool = False,
+    authorization: str = Header(None)
+):
+    """Get historical + projected price data for an asset"""
+    try:
+        await get_current_user(authorization)
+        from graph import generate_forecast
+        forecast = await generate_forecast(symbol, target_year, stress_test)
+        if not forecast:
+            raise APIError("Failed to generate forecast", 500, "FORECAST_ERROR")
+        return forecast
+    except HTTPException:
+        raise
+    except Exception as e:
+        log_error(e, f"get_forecast for {symbol}")
+        raise APIError(f"Forecast failed: {str(e)}", 500, "FORECAST_ERROR")
+
+
 if __name__ == "__main__":
     import uvicorn
     logger.info(f"Starting AI Decision Platform v2.0 in {ENV} mode")
     uvicorn.run(
         app,
-        host=os.getenv("HOST", "0.0.0.0"),
+        host=os.getenv("HOST", "127.0.0.1"),
         port=int(os.getenv("PORT", 8000)),
         log_config=None  # Use our logger
     )
-

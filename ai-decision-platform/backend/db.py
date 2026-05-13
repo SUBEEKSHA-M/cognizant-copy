@@ -33,3 +33,17 @@ def save_session(session_id: str, data: dict):
 def get_session(session_id: str):
     return _load_sessions().get(session_id)
 
+
+def list_sessions():
+    """List all available sessions with metadata"""
+    sessions = _load_sessions()
+    return [
+        {
+            "id": sid,
+            "query": data.get("query", "Unknown Query"),
+            "user": data.get("user", "System"),
+            "timestamp": data.get("timestamp", "")
+        }
+        for sid, data in sessions.items()
+    ]
+

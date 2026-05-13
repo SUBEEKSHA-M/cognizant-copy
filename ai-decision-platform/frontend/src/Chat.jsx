@@ -1,60 +1,17 @@
 import { useState, useEffect, useRef } from 'react'
 import axios from 'axios'
 
-function Chat({ setSessionId, setMessages, token, messages: parentMessages, setActiveTab }) {
+function Chat({ setSessionId, setMessages, token, messages: parentMessages, setActiveTab, setMarketData }) {
   const [query, setQuery] = useState('')
   const [loading, setLoading] = useState(false)
   const [status, setStatus] = useState('idle')
   const [ws, setWs] = useState(null)
-  const [marketData, setMarketData] = useState(null)
   const [marketUpdates, setMarketUpdates] = useState(null)
   const messagesEndRef = useRef(null)
   const wsRef = useRef(null)
   const marketWsRef = useRef(null)
 
   // Auto-scroll to latest message
-  const scrollToBottom = () => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' })
-  }
-
-  // Removed auto-scroll for messages as no longer displaying them
-
-  // Connect to market updates WebSocket on component mount
-  useEffect(() => {
-    if (!token) return
-
-    const connectMarketWs = () => {
-      const marketWs = new WebSocket(`ws://localhost:8000/ws/market-updates?token=${encodeURIComponent(token)}`)
-
-      marketWs.onopen = () => {
-        console.log('Market WebSocket opened')
-      }
-
-      marketWs.onmessage = (event) => {
-        const data = JSON.parse(event.data)
-        setMarketUpdates(data)
-      }
-
-      marketWs.onerror = (error) => {
-        console.error('Market WebSocket error:', error)
-      }
-
-      marketWs.onclose = () => {
-        console.warn('Market WebSocket closed, reconnecting...')
-        setTimeout(connectMarketWs, 3000)
-      }
-
-      marketWsRef.current = marketWs
-    }
-
-    connectMarketWs()
-
-    return () => {
-      if (marketWsRef.current) {
-        marketWsRef.current.close()
-      }
-    }
-  }, [token])
 
   const handleSubmit = async (e) => {
     e.preventDefault()
@@ -169,33 +126,6 @@ function Chat({ setSessionId, setMessages, token, messages: parentMessages, setA
     <div className="chat">
       <h2>💬 Business Decision Query</h2>
       
-      {/* Market Data Widget */}
-      {marketUpdates && (
-        <div className="market-ticker">
-          <h4>📊 Market Updates (Live)</h4>
-          <div className="ticker-items">
-            {marketUpdates.stocks && marketUpdates.stocks.map((stock, i) => (
-              <div key={`stock-${i}`} className="ticker-item">
-                <span className="symbol">{stock.symbol}</span>
-                <span className="price">${stock.price.toFixed(2)}</span>
-                <span className={`change ${stock.change >= 0 ? 'positive' : 'negative'}`}>
-                  {stock.change_percent}
-                </span>
-              </div>
-            ))}
-            {marketUpdates.crypto && marketUpdates.crypto.map((crypto, i) => (
-              <div key={`crypto-${i}`} className="ticker-item">
-                <span className="symbol">{crypto.symbol}</span>
-                <span className="price">${crypto.price.toLocaleString()}</span>
-                <span className={`change ${crypto.change_24h >= 0 ? 'positive' : 'negative'}`}>
-                  {crypto.change_24h.toFixed(2)}%
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
       {/* Messages */}
       <div className="messages-container">
         {parentMessages && parentMessages.length > 0 && (
